@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Yeswanth Indana</h1>
-<h3 align="center">A passionate software tester, working with Infosys in Hyderabad</h3>
+<h3 align="center">A passionate software product tester, working with Xinthe Technologies in Vizag - The City of Destiny</h3>
 
 
 - 🔭 I’m currently using  ** Selenium , Jenkins, Docker , Postman**
