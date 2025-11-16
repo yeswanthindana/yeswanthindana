@@ -1,98 +1,142 @@
-
-<h1 align="center">Hi 👋, I'm Yeswanth Indana</h1>
-<h3 align="center">A passionate software product tester, working with Xinthe Technologies in Vizag - The City of Destiny</h3>
+<!-- ======================== HEADER BANNER ======================== -->
 
 
-- 🔭 I’m currently using  ** Selenium , Jenkins, Docker , Postman**
+<h1 align="center">👋 Hi, I'm <span style="color:#0ef;">Yeswanth Indana</span></h1>
+<h3 align="center">🚀 QA Lead | Automation Architect | AI Testing Innovator</h3>
 
-- 🌱 I’m currently learning **new automation techniques**
+<!-- ======================== BADGES ROW ======================== -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yeswanthindana&label=Profile%20Visits&color=blueviolet&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/yeswanthindana?style=for-the-badge&color=brightgreen" />
+  <img src="https://img.shields.io/badge/AI%20Testing-Enthusiast-purple?style=for-the-badge" />
+</p>
 
-- 👯 I’m looking to collaborate on **Cypress, Selenium, Playwright**
+<!-- ======================== TYPING ANIMATION ======================== -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00f7ff&size=25&center=true&vCenter=true&width=800&lines=QA+Lead+%7C+Automation+Architect+%7C+AI+Testing;Selenium+%7C+Cypress+%7C+Playwright+Expert;Building+Modern+Frameworks+%26+AI+Agents;Always+Learning+Always+Evolving+💡" />
+</p>
 
-- 👨‍💻 All of my projects are available at [https://github.com/yeswanthindana](https://github.com/yeswanthindana)
+---
 
-- 💬 Ask me about **Testing Process,Cypress,Selenium,Framework SetUp, CI/CD**
+# 🧑‍💻 About Me
 
-- 📫 You can reach me at **indanayeswanth@gmail.com**
+- 🔭 Working with **Selenium • Playwright • Cypress • Jenkins • Docker**
+- 🤖 Exploring **AI-powered testing with OpenAI/Gemini**
+- ☁️ Interest in **Cloud DevOps & Scalable Test Infrastructure**
+- 🚀 Building **Test Frameworks**, **CI/CD pipelines**, and **AI Agents**
+- 📬 Reach me: **indanayeswanth@gmail.com**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://bitbucket.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/bitbucket/bitbucket-icon.svg" alt="bitbucket" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.cypress.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cypressio/cypressio-original.svg" alt="cypress" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <br/>
+---
 
-  <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/githubactions.svg" alt="github actions" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://grafana.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.atlassian.com/software/jira" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/atlassian_jira/atlassian_jira-icon.svg" alt="jira" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.java.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <br/>
+<!-- ======================== PREMIUM TECH STACK ======================== -->
 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.jenkins.io" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://jmeter.apache.org/" target="_blank" rel="noreferrer">
-    <img src="https://jmeter.apache.org/images/jmeter.png" alt="jmeter" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.microfocus.com/en-us/products/alm-quality-center/overview" target="_blank" rel="noreferrer">
-    <img src="https://alm.morneaushepell.com/qcbin/images/alm_logo.png" alt="hp alm" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.postman.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <br/>
+<h1>⚙️ Tech Stack</h1>
 
-  <a href="https://playwright.dev/" target="_blank" rel="noreferrer">
-    <img src="https://playwright.dev/img/playwright-logo.svg" alt="playwright" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://rest-assured.io/" target="_blank" rel="noreferrer">
-    <img src="https://i.ytimg.com/vi/8nAgzJea1L8/maxresdefault.jpg" alt="rest assured" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.selenium.dev/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg" alt="selenium" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://slack.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/slack/slack-icon.svg" alt="slack" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <br/>
+<!-- ======================== LANGUAGES ======================== -->
+<div class="glass">
+  <h3>💻 Programming Languages</h3>
+  <p class="icon-grid">
+    <img src="https://skillicons.dev/icons?i=java&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=python&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=js&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="55" />
+  </p>
+</div>
 
-  <a href="https://azure.microsoft.com/en-us/products/devops" target="_blank" rel="noreferrer">
-    <img src="https://www.clipartkey.com/mpngs/m/146-1465646_azure-devops-logo.png" alt="azure devops" width="40" height="40" style="margin: 10px;"/>
-  </a>
+<!-- ======================== AUTOMATION ======================== -->
+<div class="glass">
+  <h3>🧪 Test Automation</h3>
+  <p class="icon-grid">
+    <img src="https://skillicons.dev/icons?i=selenium&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=playwright&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=cypress&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=pycharm&theme=dark" width="55" />
+    <img src="https://img.shields.io/badge/Appium-7131F5?logo=appium&logoColor=white&style=for-the-badge" height="40" />
+    <img src="https://img.shields.io/badge/Mobile%20Testing-2E86C1?style=for-the-badge&logo=android&logoColor=white" height="40" />
+  </p>
+</div>
+
+<!-- ======================== DEVOPS ======================== -->
+<div class="glass">
+  <h3>⚙️ DevOps & CI/CD</h3>
+  <p class="icon-grid">
+    <img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="55" />
+  </p>
+</div>
+
+<!-- ======================== TESTING/TOOLS ======================== -->
+<div class="glass">
+  <h3>🔧 Tools & Platforms</h3>
+  <p class="icon-grid">
+    <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=jira&theme=dark" width="55" />
+
+    <!-- Badges for unsupported icons -->
+    <img src="https://img.shields.io/badge/Bitbucket-0052CC?logo=bitbucket&logoColor=white&style=for-the-badge" height="40" />
+    <img src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white&style=for-the-badge" height="40" />
+  </p>
+</div>
+
+<!-- ======================== VERSION CONTROL ======================== -->
+<div class="glass">
+  <h3>📦 Version Control</h3>
+  <p class="icon-grid">
+    <img src="https://skillicons.dev/icons?i=git&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" width="55" />
+    <img src="https://img.shields.io/badge/Bitbucket-0052CC?logo=bitbucket&logoColor=white&style=for-the-badge" height="40" />
+  </p>
+</div>
+
+<!-- ======================== IDEs ======================== -->
+<div class="glass">
+  <h3>🧰 IDEs & Editors</h3>
+  <p class="icon-grid">
+    <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" width="55" />
+    <img src="https://skillicons.dev/icons?i=pycharm&theme=dark" width="55" />
+  </p>
+</div>
+
+<!-- ======================== END TECH STACK ======================== -->
+
+
+---
+
+# 📊 GitHub Stats
+
+<div align="center">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=yeswanthindana&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yeswanthindana&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=yeswanthindana&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+# 🚀 Featured Projects
+
+| Project | Description | Tech |
+|--------|-------------|------|
+| 🤖 **AI-Powered QA Agent** | Integrates Selenium/Appium with LLMs | Python / OpenAI / Gemini |
+| 🧪 **Selenium Hybrid Framework** | POM + Data-Driven + Docker | Java / Selenium |
+| 🌐 **Playwright Cross-Browser Suite** | CI/CD + Parallel Execution | TypeScript / Playwright |
+| 🔗 **API Automation Framework** | Rest Assured + Reporting | Java / REST |
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+  <a href="mailto:indanayeswanth@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="50"/></a>
+  <a href="https://github.com/yeswanthindana"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="50"/></a>
+  <a href="https://www.linkedin.com/in/yeswanth-indana/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="50"/></a>
 </p>
 
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yeswanthindana&show_icons=true&locale=en&layout=compact" alt="yeswanthindana" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yeswanthindana&show_icons=true&locale=en" alt="yeswanthindana" /></p>
+# 🎉 Thank You!
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yeswanthindana&" alt="yeswanthindana" /></p>
+⭐ *If you like my repositories, don't forget to star them!*  
