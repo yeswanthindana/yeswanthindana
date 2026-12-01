@@ -21,7 +21,7 @@
 
 ## 👨‍💻 About Me
 
-I am a **Quality Engineering professional with 6+ years of experience** in test automation, framework development, technical leadership, performance engineering, and AI-powered application testing.
+I am a **Quality Engineering professional with 7+ years of experience** in test automation, framework development, technical leadership, performance engineering, and AI-powered application testing.
 
 My focus is on designing scalable automation solutions, improving system reliability, and enabling continuous quality across the software development lifecycle.
 
@@ -295,11 +295,6 @@ flowchart LR
 <div align="center">
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yeswanthindana&bg_color=0d1117&color=38bdf8&line=0078d4&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yeswanthindana/yeswanthindana/contribution-snake/snake-dark.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/yeswanthindana/yeswanthindana/contribution-snake/snake.svg" alt="Animated snake moving across my GitHub contribution calendar"/>
-</picture>
 
 </div>
 
